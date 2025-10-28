@@ -1,0 +1,10 @@
+FOR MY GROUPMATES:
+    Do you guys wanna make a script file that runs all of the code from scanner -> parser
+    or just keep it as making the user write `./scanner` and `./parser`
+
+INSTRUCTIONS
+    Run executable or make your own executable.
+    The scanner will scan any text file (.txt) that has the word `input` in it,
+    regardless of where in the filename it is placed as long as it reads the whole string.
+
+    The parser will look for 
