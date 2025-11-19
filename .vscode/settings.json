@@ -2,6 +2,8 @@
     "files.associations": {
         "fstream": "cpp",
         "xstring": "cpp",
-        "string": "cpp"
+        "string": "cpp",
+        "xlocale": "cpp",
+        "filesystem": "cpp"
     }
 }
