@@ -1,0 +1,51 @@
+Identifier          a_
+If                  IF
+Else                ELSE
+Endif               ENDIF
+Sqrt                SQRT
+Print               PRINT
+And                 AND
+Or                  OR
+Not                 NOT
+Lexical Error at line 0: Invalid number format 
+Error
+Lexical Error at line 0: Invalid number format 
+Error
+String              "you are a test sentence"
+Semicolon           ;
+Identifier          if
+Identifier          else
+Identifier          endif
+Identifier          sqrt
+Identifier          print
+Identifier          and
+Identifier          or
+Identifier          not
+Number              5213
+Colon               :
+Semicolon           ;
+Equal               =
+Assign              :=
+Semicolon           ;
+Colon               :
+Identifier          _x_
+Lexical Error at line 0: Invalid number format 
+Error
+Identifier          ou
+Identifier          are
+Identifier          another
+Identifier          test
+Identifier          sentence
+Lexical Error at line 0: Illegal character/character sequence 
+Error
+Number              1
+Multiply            *
+Number              3
+Multiply            *
+Number              13
+Minus               -
+Lexical Error at line 0: Invalid number format 
+Error
+Number              4
+Plus                +
+EndofFile

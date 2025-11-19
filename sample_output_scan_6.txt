@@ -1,0 +1,47 @@
+Identifier          a
+Assign              :=
+Number              1
+Identifier          b
+Assign              :=
+Number              2
+Identifier          c
+Assign              :=
+Number              3
+Identifier          sum
+Assign              :=
+Identifier          a
+Plus                +
+Lexical Error at line 0: Invalid number format 
+Error
+Plus                +
+Lexical Error at line 0: Invalid number format 
+Error
+Semicolon           ;
+Identifier          mean
+Assign              :=
+Identifier          sum
+Divide              /
+Number              3
+If                  IF
+Identifier          mean
+GreaterThan         >
+Number              0
+Print               PRINT
+LeftParen           (
+String              "We have a positive mean value."
+RightParen          )
+Semicolon           ;
+Else                ELSE
+Print               PRINT
+LeftParen           (
+String              "the mean value is negative"
+RightParen          )
+Semicolon           ;
+Endif               ENDIF
+Semicolon           ;
+Print               PRINT
+LeftParen           (
+String              "end of program"
+RightParen          )
+Semicolon           ;
+EndofFile

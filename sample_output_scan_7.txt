@@ -1,0 +1,82 @@
+If                  IF
+Identifier          a
+GreaterThan         >
+Identifier          b
+Colon               :
+Print               PRINT
+LeftParen           (
+String              "I love Python"
+RightParen          )
+Semicolon           ;
+Endif               ENDIF
+Semicolon           ;
+If                  IF
+Identifier          a
+GTEqual             >=
+Identifier          b
+And                 AND
+Identifier          c
+LTEqual             <=
+Identifier          D
+And                 AND
+Identifier          E
+NotEqual            !=
+Identifier          F
+Colon               :
+Print               PRINT
+LeftParen           (
+String              "I love COBOL"
+RightParen          )
+Semicolon           ;
+Endif               ENDIF
+Semicolon           ;
+If                  IF
+Identifier          a
+NotEqual            !=
+Identifier          b
+Or                  OR
+Identifier          c
+LTEqual             <=
+Identifier          D
+Or                  OR
+Identifier          E
+NotEqual            !=
+Identifier          F
+Or                  OR
+Identifier          F
+Equal               =
+Lexical Error at line 0: Invalid number format 
+Error
+Print               PRINT
+LeftParen           (
+String              "PHP IS THE MOST BEAUTIFUL LANGUAGE IN THE WORLD"
+RightParen          )
+Semicolon           ;
+Endif               ENDIF
+Semicolon           ;
+If                  IF
+Identifier          a
+LTEqual             <=
+Identifier          b
+And                 AND
+Identifier          c
+GTEqual             >=
+Identifier          D
+Or                  OR
+Identifier          e
+NotEqual            !=
+Identifier          F
+Colon               :
+Print               PRINT
+LeftParen           (
+String              "not okay"
+RightParen          )
+Semicolon           ;
+Endif               ENDIF
+Semicolon           ;
+Print               PRINT
+LeftParen           (
+String              "See you"
+RightParen          )
+Semicolon           ;
+EndofFile

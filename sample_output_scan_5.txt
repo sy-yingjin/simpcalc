@@ -1,0 +1,45 @@
+Identifier          a
+Assign              :=
+Number              1
+Identifier          b
+Assign              :=
+Number              2
+Identifier          a
+Assign              :=
+Identifier          a
+Plus                +
+Lexical Error at line 0: Invalid number format 
+Error
+Semicolon           ;
+Identifier          b
+Assign              :=
+Identifier          a
+Minus               -
+Lexical Error at line 0: Invalid number format 
+Error
+Semicolon           ;
+Identifier          a
+Assign              :=
+Identifier          a
+Minus               -
+Lexical Error at line 0: Invalid number format 
+Error
+Semicolon           ;
+If                  IF
+Identifier          a
+GreaterThan         >
+Identifier          b
+Colon               :
+Print               PRINT
+LeftParen           (
+String              "done"
+RightParen          )
+Semicolon           ;
+Endif               ENDIF
+Semicolon           ;
+Print               PRINT
+LeftParen           (
+String              "end of program"
+RightParen          )
+Semicolon           ;
+EndofFile

@@ -1,0 +1,104 @@
+Identifier          just
+Identifier          a
+Identifier          bunch
+Identifier          of
+Identifier          identifiers
+Identifier          these
+Identifier          have
+Identifier          numb3Rs
+Identifier          and
+Identifier          under_sc0res
+Number              1
+Identifier          bc
+Identifier          abc1
+If                  IF
+Identifier          I
+Print               PRINT
+Else                ELSE
+Colon               :
+Lexical Error at line 0: Invalid number format 
+Error
+Identifier          st
+Lexical Error at line 0: Invalid number format 
+Error
+String              3"string with &%@#$ characters +++--**"
+Lexical Error at line 0: Unterminated string 
+Error
+Lexical Error at line 0: Invalid number format 
+Error
+Identifier          he
+Identifier          other
+Identifier          half
+Lexical Error at line 0: Unterminated string 
+Error
+Identifier          aaa
+String              " + "
+Identifier          aaa
+Identifier          how
+Identifier          about
+Lexical Error at line 0: Unterminated string 
+Error
+String              " aa // "
+If                  IF
+Else                ELSE
+Endif               ENDIF
+Sqrt                SQRT
+Print               PRINT
+And                 AND
+Or                  OR
+Not                 NOT
+Identifier          if
+Identifier          else
+Identifier          endif
+Identifier          sqrt
+Identifier          print
+Identifier          and
+Identifier          or
+Identifier          not
+Raise               **
+Multiply            *
+Multiply            *
+Plus                +
+Lexical Error at line 0: Invalid number format 
+Error
+Lexical Error at line 0: Invalid number format 
+Error
+Minus               -
+Divide              /
+Raise               **
+LessThan            <
+Equal               =
+GreaterThan         >
+GTEqual             >=
+LessThan            <
+Equal               =
+NotEqual            !=
+Lexical Error at line 0: Illegal character/character sequence 
+Error
+Identifier          uch
+Colon               :
+Semicolon           ;
+Equal               =
+Assign              :=
+Semicolon           ;
+Identifier          _
+Identifier          _x
+Identifier          x_
+Lexical Error at line 0: Invalid number format 
+Error
+Raise               **
+Identifier          b
+Raise               **
+Identifier          c
+Number              3
+Minus               -
+Lexical Error at line 0: Invalid number format 
+Error
+Number              2
+Minus               -
+Lexical Error at line 0: Invalid number format 
+Error
+Number              1
+Identifier          he
+Identifier          end
+EndofFile
